@@ -18,7 +18,7 @@ public class Quiz_4 {
 
 public static void main (String[]args){
 	
-	String [][]matrix= new String[2][2];
+	String [][]matriz= new String[2][2];
 	
 	matrix[0][0]="juana";
 	matrix[0][1]="se quedo";
