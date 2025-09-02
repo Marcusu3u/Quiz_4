@@ -7,12 +7,12 @@ public class Quiz_4 {
 		
 		String [][]matrix= new String[2][2];
 		
-		matrix[0][0]="juana";
+		matrix[0][0]="Maria";
 		matrix[0][1]="se quedo";
-		matrix[1][0]="mateo";
+		matrix[1][0]="Pedro";
 		matrix[1][1]="no se quedo";
 		
-		System.out.println(Quiz_4.isEmpty("Juana"));
+		System.out.println(Quiz_4.isEmpty("Maria"));
 
 		System.out.println(Quiz_4.isEmpty(""));
 		
